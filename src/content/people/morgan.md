@@ -1,6 +1,6 @@
 ---
 name: Morgan
 role: TBC
-status: alumni
+status: current
 order: 7
 ---
