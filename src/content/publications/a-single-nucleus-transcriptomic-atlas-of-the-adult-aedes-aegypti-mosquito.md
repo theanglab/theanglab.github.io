@@ -8,6 +8,5 @@ authors: >-
 journal: Cell, 188(25), 7267–7290.e26
 year: 2025
 doi: 10.1016/j.cell.2025.10.008
-url: Josh is credited as a member of the consortium.
-highlighted: false
+highlighted: true
 ---
