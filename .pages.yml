@@ -202,3 +202,22 @@ content:
       - name: body
         label: Full research description
         type: rich-text
+
+      - name: contact_name
+        label: Contact name and qualifications
+        type: string
+      - name: contact_role
+        label: Contact job title
+        type: string
+      - name: contact_email
+        label: Contact email address
+        type: string
+      - name: contact_x
+        label: X profile URL
+        type: string
+      - name: contact_scholar
+        label: Google Scholar URL
+        type: string
+      - name: contact_linkedin
+        label: LinkedIn profile URL
+        type: string
