@@ -1,5 +1,91 @@
+
 ---
 import Layout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
+
+const contact = {
+  contact_name: 'Joshua Ang, PhD, FRES',
+  contact_role: 'Wellcome Trust ECA & YESI DH Fellow',
+  contact_email: 'joshua.ang@york.ac.uk',
+  contact_x: 'https://twitter.com/joshxdang',
+  contact_linkedin: 'https://www.linkedin.com/in/joshua-ang-xin-de-83121b90',
+  contact_scholar: 'https://scholar.google.com/citations?user=Vb8SXTYAAAAJ&hl=en',
+  ...site
+};
 ---
-<Layout title="Contact"><section class="page-head wrap"><p class="eyebrow">GET IN TOUCH</p><h1>Contact</h1><p>{site.contact_note}</p></section><section class="cream-section section-space"><div class="wrap editorial-two-col"><div><p class="eyebrow">FIND US</p><h2>The Ang Lab</h2></div><div><p>{site.affiliation}<br/>University of York<br/>York, United Kingdom</p><p>For contact information and institutional enquiries, please use the University of York website.</p><a class="text-link" href="https://www.york.ac.uk/biology/">Visit the Department of Biology ↗</a></div></div></section></Layout>
+
+<Layout title="Contact">
+
+  <section class="page-head wrap">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h1>Contact</h1>
+    <p>{site.contact_note}</p>
+  </section>
+
+  <section class="cream-section section-space">
+    <div class="wrap editorial-two-col">
+
+      <div>
+        <p class="eyebrow">FIND US</p>
+        <h2>The Ang Lab</h2>
+
+        <p>
+          Department of Biology<br/>
+          University of York<br/>
+          York, United Kingdom
+        </p>
+
+        <a class="text-link"
+           href="https://www.york.ac.uk/biology/">
+          Visit the Department of Biology ↗
+        </a>
+      </div>
+
+      <div>
+        <p class="eyebrow">CONTACT US</p>
+        <h2>{contact.contact_name}</h2>
+
+        <p>{contact.contact_role}</p>
+
+        {contact.contact_email && (
+          <p>
+            <strong>Email:</strong><br/>
+            <a class="text-link"
+               href={`mailto:${contact.contact_email}`}>
+              {contact.contact_email}
+            </a>
+          </p>
+        )}
+
+        <div style="display:flex; flex-wrap:wrap; gap:1.25rem; margin-top:1.5rem;">
+
+          {contact.contact_x && (
+            <a class="text-link"
+               href={contact.contact_x}
+               target="_blank" rel="noopener noreferrer">
+              X ↗
+            </a>
+          )}
+
+          {contact.contact_scholar && (
+            <a class="text-link"
+               href={contact.contact_scholar}
+               target="_blank" rel="noopener noreferrer">
+              Google Scholar ↗
+            </a>
+          )}
+
+          {contact.contact_linkedin && (
+            <a class="text-link"
+               href={contact.contact_linkedin}
+               target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+          )}
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Layout>
