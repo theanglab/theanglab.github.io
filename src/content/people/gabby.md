@@ -2,5 +2,5 @@
 name: Gabby
 role: TBC
 status: alumni
-order: 2
+order: 4
 ---
